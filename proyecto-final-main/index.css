@@ -56,7 +56,6 @@ main /*toma todos los main del html*/ {
 
 .logo-equipo /*toma unicamente las img de los logos de los equipos*/ {
     width: 140px;
-    height: 200px;
 }
 
 
@@ -154,7 +153,7 @@ main /*toma todos los main del html*/ {
 }
 
 .jugador p /*afecta al parrafo del barcha.html y bachira.html*/{
-    flex: 1;
+    flex: 1; /*permite que un elemento crezca y ocupe el espacio disponible dentro del contenedor Flexbox.*/
     min-width: 0; /*permite que un elemento se reduzca y evita que su contenido se desborde del contenedor.*/
     margin: 0;
     text-align: justify;
