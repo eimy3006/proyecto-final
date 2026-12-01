@@ -1,0 +1,234 @@
+header /*header de todos los html*/ {
+    display: flex;
+    /*convierte un elemento en un contenedor flexible */
+    justify-content: space-evenly;
+    /*distribuye los elementos dejando el mismo espacio entre ellos y los bordes del contenedor.*/
+    padding: 10px;
+    /*Es el espacio interior entre el borde y el contenido real. */
+    background-color: black;
+    /*Color del fondo*/
+    align-items: center;
+
+}
+
+.logo /*logo de blue lock del header*/ {
+    width: 150px;
+    /* ancho */
+    height: 150px;
+    /*altura*/
+}
+
+.items /*esta en el header en la lista desordenada*/{
+    list-style: none;
+    /*Se quita las viñetas de la lista*/
+    display: flex;
+    align-items: center;
+   /*centra los elementos hijos en el eje transversal del contenedor.*/
+}
+
+.items li a /*solo toma el texto de la lista desordenada*/{
+    text-decoration: none;
+    font-size: 20px;
+    /*Tamaño de la fuente*/
+    padding: 10px;
+    color: antiquewhite;
+    /*el color del texto*/
+    font-family: "Roboto Condensed", sans-serif;
+    /*Fuente de la letra*/
+
+}
+
+main /*toma todos los main del html*/ {
+    background-color: #003058;
+    padding: 5%;
+}
+
+.titulo /*toma el h1 del index.html*/ {
+    text-align: center;
+    text-decoration: underline;
+    /*subrayado*/
+    margin: 0%;
+    /*Es el espacio exterior de la caja, que separa el elemento de otros elementos vecinos.*/
+    font-family: "Bebas Neue", sans-serif;
+
+
+}
+
+.logo-equipo /*toma unicamente las img de los logos de los equipos*/ {
+    width: 140px;
+    height: 200px;
+}
+
+
+.equipos /*esta en la division de lo del titulo a los logos y texto de los equipos, en index.html*/ {
+    display: flex;
+    flex-wrap: wrap;
+    /*permite que los elementos pasen a una nueva línea cuando no hay espacio suficiente en el contenedor.*/
+    justify-content: center; /*centra los elementos hijos en el eje principal del contenedor*/
+    gap: 20px;
+    /*Define el espacio entre los elementos*/
+    text-align: center; /*centra el texto dentro de un contenedor*/
+}
+
+.equipos article /*toma unicamente el article de los equipos del index.html*/ {
+    display: flex; 
+    align-items: center;
+    gap: 15px;
+    margin: 20px;
+}
+
+.info-equipos /*solo toma unicamente la informacion del equipo, en index.html*/ {
+    display: flex;
+    flex-direction: column; /*organiza los elementos hijos en una columna, de arriba hacia abajo.*/
+}
+
+.info-equipos p  /*solo modifica el texto de la info de los equipos en index.html*/ {
+    margin: 5px 0;
+    font-family: "Roboto Condensed", sans-serif;
+    color: antiquewhite;
+    text-align: justify; /*alinea el texto con ambos márgenes, distribuyendo el espacio entre palabras para que las líneas ocupen todo el ancho.*/
+}
+
+.redes /*solo afecta a las img del fotter, en todos los html*/ {
+    width: 40px;
+    height: 40px;
+}
+
+.lista-redes /*solo afecta a la lista desordenada del fotter, en todos los html*/ {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+}
+
+.footer /*solo afecta al fotter, en todos los html*/ {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    padding: 10px 10px;
+    background-color: black;
+    color: white;
+}
+
+.titulo-equipo /*afecta al titulo del principio en el barcha.html*/ {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    text-decoration: underline;
+    font-family: "Bebas Neue", sans-serif;
+
+}
+
+.barcha /*afecta al titulo del equipo h1, en barcha.html*/  {
+    width: 50px;
+    height: auto;
+}
+
+.jugador /*afecta a la img del entrenador y a la de bachira, en barcha.hmtl y bachira.html*/ {
+    display: flex;
+    flex-direction: row; /*organiza los elementos hijos en una fila horizontal, de izquierda a derecha.*/
+    align-items: center;
+    width: 100%;
+    height: auto; /*ajusta automáticamente la altura de un elemento según su contenido.*/
+    margin: 0;
+}
+
+.info-jugador /*afecta a la informacion del entrenador y a la de bachira, en barcha.html y bachira.html*/ {
+    display: flex;
+    flex-direction: column; /*organiza los elementos hijos en una columna, uno debajo del otro.*/
+    align-items: center;
+    flex-shrink: 0; /*evita que un elemento se reduzca cuando falta espacio en el contenedor Flexbox.*/
+    width: 220px;
+}
+
+.info-jugador h2 /*afecta unicamente al nombre del entrenador en barcha.html*/{
+    margin: 0%;
+    font-family: "Bebas Neue", sans-serif;
+}
+
+.info-jugador img /*afecta a la imagen que esta en div de info-jugador, en barcha.html y bachira.html*/ {
+    width: 200px;
+    height: auto;
+}
+
+.jugador p /*afecta al parrafo del barcha.html y bachira.html*/{
+    flex: 1;
+    min-width: 0; /*permite que un elemento se reduzca y evita que su contenido se desborde del contenedor.*/
+    margin: 0;
+    text-align: justify;
+    justify-content: center;
+    line-height: 1.5; /*controla la altura de las líneas de texto y el espacio entre ellas (interlineado).*/
+    font-family: "Roboto Condensed", sans-serif;
+    color: antiquewhite;
+    padding: 5%;
+    text-align: justify;
+}
+
+
+.contenedor-jugadores /*afecta a todo el div donde estan los jugadores en barcha.html*/ {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    text-align: center;
+}
+
+.contenedor-jugadores h3 /*afecta solo h3 de los jugadores en barcha.html*/ {
+    width: 100%;
+    text-align: center;
+    text-decoration: underline;
+    font-family: "Bebas Neue", sans-serif;
+
+
+}
+
+.contenedor-jugadores article /*afecta solo al article en donde estan los jugadores en barcha.html*/{
+    width: 30%;
+    display: flex;
+    justify-content: center;
+}
+
+.jugador-principal /*afecta solo a las img de los jugadores, en barcha.html*/{
+    width: 200px;
+    height: 250px;
+    object-fit: cover; /*hace que la imagen ocupe todo el contenedor sin deformarse, recortando lo que sobra.*/
+}
+
+.contenedor-imagenes /*contiene las img  del div de bachira, en bachira.html*/{
+    display: flex;
+    justify-content: center;
+    align-items: flex-start; /*alinea los elementos hijos al inicio del eje transversal*/
+    gap: 30px;
+}
+
+.imagen /*afecta solo al div de las imagenes de bachira, en bachira.html*/ {
+    display: flex;
+    flex-direction: column; /*organiza los elementos hijos verticalmente, uno debajo del otro.*/
+    align-items: center;
+}
+
+.imagen h2 /*afecta solo al h2 que esta dentro del div imagen, en bachira.html*/{
+    text-align: center;
+    font-family: "Bebas Neue", sans-serif;
+
+}
+
+.manga,
+.representacion /*afecta unicamente a las img de bachira, en bachira.html*/ {
+    width: 300px;
+    height: 300px;
+}
+
+.bachira /*afecta unicamente al nombre del pj, en bachira.html*/ {
+    font-family: "Bebas Neue", sans-serif;
+
+}
+
+.datos-equipo /*afecta unicamente a la p con la info del equipo, en barcha.html*/{
+    font-family: "Roboto Condensed", sans-serif;
+    margin: 0%;
+    color: antiquewhite;
+    text-align: justify;
+}
